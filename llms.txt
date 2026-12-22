@@ -42,3 +42,5 @@
 - [Gravatar](https://gravatar.com/vmartemucci)
 - [Kaggle](https://www.kaggle.com/vincenzomartemucci)
 - [YouTube](https://www.youtube.com/@vincenzo_martemucci)
+- [Dev.to](https://dev.to/vincenzomartemucci)
+- [Stack Overflow](https://stackoverflow.com/users/10511815/vincenzo-martemucci)
