@@ -1,0 +1,44 @@
+# Vincenzo Martemucci
+
+> BI & Analytics Engineer based in the Atlanta area, Georgia, USA, originally from Puglia, Italy, and a classically trained opera tenor who performed internationally from 2008 to 2019. Official website: https://vincenzomartemucci.tech
+
+## Technical Expertise
+
+- Role: BI & Analytics Engineer (software and data engineering).
+- SQL: data modeling, query optimization, multi-database analysis, root-cause analysis with SQL and logs.
+- Power BI / DAX: dashboard and data-model development for reporting.
+- ETL validation and data quality: validating data pipelines and reporting outputs.
+- Python: data analysis, machine learning with scikit-learn, NLP, and LLM-based tooling.
+- Datadog: monitoring and proactive issue detection.
+- REST APIs: API-based integrations and troubleshooting.
+- Selected public projects on GitHub: LLM News Rewriter (Python, Groq/Claude), CO2 Emissions Predictor (Random Forest, K-Means), Fake News Detection (NLP, scikit-learn), Heart Disease Prediction (logistic regression), HN Article Scraper (Python CLI).
+
+## Opera & Stage Career
+
+- Classical opera tenor (tenore lirico), performing 2008–2019 in Italy, Germany, Spain, Turkey, and Hungary.
+- Opera roles include Ferrando in Mozart's "Così fan tutte" (Theater Bielefeld), Count Almaviva in Rossini's "Il barbiere di Siviglia", Nemorino in Donizetti's "L'elisir d'amore", and Matteo Borsa in Verdi's "Rigoletto" (Gaziantep, Turkey). Also appeared in "Giulietta e Romeo" in Martina Franca.
+- 2017–2018: appeared in "Cavalleria rusticana", "Pagliacci", and "Tosca", directed by Cristina Mazzavillani Muti in Ravenna.
+- Sang in Ponchielli's "La Gioconda" (broadcast on Rai 5) and Verdi's "Il corsaro".
+- Concert and recital work: Schubert's complete "Winterreise", a tour of 20 Lieder recitals in Germany, and the 2018 solo recital tour "Amore Italiano" across Eastern Europe (including Hungary, Albania, Turkey, Greece, Bulgaria, and Romania).
+- Sacred music soloist: Mozart's Requiem, Rossini's "Stabat Mater" and "Petite messe solennelle", and Saint-Saëns's "Oratorio de Noël".
+- Also worked as chorus master and organized concert seasons in Puglia.
+- Screen credits listed on IMDb include "Il ladro di giorni" (2019) and "Balletto di guerra" (2004).
+
+## Education & Recognition
+
+- M.A. in Classical Voice / Opera, Conservatorio E.R. Duni, Matera, Italy (2013, grade 9.75/10).
+- B.Sc. in Computer Science, Università degli Studi di Bari Aldo Moro (2022).
+- First prize, Premio Michelangelo international opera competition (2009).
+- Second place, Deutsch Lied Competition, Rostock, Germany (2011).
+- Masterclasses with baritone Claudio Desderi, Chiara Taigi, and voice specialist Franco Fussi.
+
+## Official Profiles
+
+- [Website](https://vincenzomartemucci.tech)
+- [LinkedIn](https://www.linkedin.com/in/vincenzo-m-9197a553)
+- [GitHub](https://github.com/raimondoDiSangro)
+- [IMDb](https://www.imdb.com/name/nm10434088/)
+- [About.me](https://about.me/vincenzomartemucci)
+- [Gravatar](https://gravatar.com/vmartemucci)
+- [Kaggle](https://www.kaggle.com/vincenzomartemucci)
+- [YouTube](https://www.youtube.com/@vincenzo_martemucci)
