@@ -1,16 +1,14 @@
 # Vincenzo Martemucci
 
-> BI & Analytics Engineer based in the Atlanta area, Georgia, USA, originally from Puglia, Italy, and a classically trained opera tenor who performed internationally from 2008 to 2019. Official website: https://vincenzomartemucci.tech
+> BI, Analytics & Software Engineer with applied AI expertise, based in the Atlanta area, Georgia, USA, originally from Puglia, Italy, and a classically trained opera tenor who performed internationally from 2008 to 2019. Builds, automates, and supports production data and software systems. Official website: https://vincenzomartemucci.tech
 
 ## Technical Expertise
 
-- Role: BI & Analytics Engineer (software and data engineering).
-- SQL: data modeling, query optimization, multi-database analysis, root-cause analysis with SQL and logs.
-- Power BI / DAX: dashboard and data-model development for reporting.
-- ETL validation and data quality: validating data pipelines and reporting outputs.
-- Python: data analysis, machine learning with scikit-learn, NLP, and LLM-based tooling.
-- Datadog: monitoring and proactive issue detection.
-- REST APIs: API-based integrations and troubleshooting.
+- Role: BI, Analytics & Software Engineer with applied AI expertise; also software and data engineering, with a background in production and technical support.
+- BI & Analytics: SQL data modeling, query optimization, and multi-database analysis; Power BI / DAX dashboard and data-model development for reporting; ETL validation and data quality for data pipelines and reporting outputs.
+- Software Engineering: Python tooling and automation, REST API integrations, Linux, and Git-based version control.
+- Applied AI: LLM workflows and AI-assisted engineering, including automated content and data tooling; see LLM News Rewriter (https://github.com/raimondoDiSangro/llm-news-rewriter), a config-driven Python tool that rewrites articles with LLMs (Groq / Anthropic Claude). Also machine learning with scikit-learn and NLP.
+- Production Support & Reliability: Datadog monitoring and proactive issue detection, root-cause analysis with SQL and logs, REST API troubleshooting, and technical escalations for production systems.
 - Selected public projects on GitHub: LLM News Rewriter (Python, Groq/Claude), CO2 Emissions Predictor (Random Forest, K-Means), Fake News Detection (NLP, scikit-learn), Heart Disease Prediction (logistic regression), HN Article Scraper (Python CLI).
 
 ## Opera & Stage Career
