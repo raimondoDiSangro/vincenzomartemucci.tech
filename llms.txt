@@ -1,13 +1,13 @@
 # Vincenzo Martemucci
 
-> BI, Analytics & Software Engineer with applied AI expertise, based in the Atlanta area, Georgia, USA, originally from Puglia, Italy, and a classically trained opera tenor who performed internationally from 2008 to 2019. Builds, automates, and supports production data and software systems. Official website: https://vincenzomartemucci.tech
+> Analytics, Data & Production Support specialist with applied AI expertise, based in the Atlanta area, Georgia, USA, originally from Puglia, Italy, and a classically trained opera tenor who performed internationally from 2008 to 2019. Builds, automates, and supports production data systems and technical workflows. Official website: https://vincenzomartemucci.tech
 
 ## Technical Expertise
 
-- Role: BI, Analytics & Software Engineer with applied AI expertise; also software and data engineering, with a background in production and technical support.
+- Role: Analytics, Data & Production Support with applied AI expertise; data analytics, automation, C#, SQL, Python, and production/technical support.
 - BI & Analytics: SQL data modeling, query optimization, and multi-database analysis; Power BI / DAX dashboard and data-model development for reporting; ETL validation and data quality for data pipelines and reporting outputs.
-- Software Engineering: Python tooling and automation, REST API integrations, Linux, and Git-based version control.
-- Applied AI: LLM workflows and AI-assisted engineering, including automated content and data tooling; see LLM News Rewriter (https://github.com/raimondoDiSangro/llm-news-rewriter), a config-driven Python tool that rewrites articles with LLMs (Groq / Anthropic Claude). Also machine learning with scikit-learn and NLP.
+- Scripting, APIs & Tooling: Python tooling and automation, C#, REST API integrations, Linux, and Git-based version control.
+- Applied AI: LLM workflows and AI-assisted analytics and automation, including automated content and data tooling; see LLM News Rewriter (https://github.com/raimondoDiSangro/llm-news-rewriter), a config-driven Python tool that rewrites articles with LLMs (Groq / Anthropic Claude). Also machine learning with scikit-learn and NLP.
 - Production Support & Reliability: Datadog monitoring and proactive issue detection, root-cause analysis with SQL and logs, REST API troubleshooting, and technical escalations for production systems.
 - Selected public projects on GitHub: LLM News Rewriter (Python, Groq/Claude), CO2 Emissions Predictor (Random Forest, K-Means), Fake News Detection (NLP, scikit-learn), Heart Disease Prediction (logistic regression), HN Article Scraper (Python CLI).
 
